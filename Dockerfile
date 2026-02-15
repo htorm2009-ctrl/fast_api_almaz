@@ -4,7 +4,7 @@ ENV PYTHONUNBUFFERD=1
 
 WORKDIR /app
 
-COPY reg.txt /mysite/
+COPY reg.txt .
 
 RUN pip install --upgrabe pip && \
     pip install -r reg.txt
